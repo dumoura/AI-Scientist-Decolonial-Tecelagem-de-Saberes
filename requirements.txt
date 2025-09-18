@@ -1,0 +1,9 @@
+anthropic>=0.25.0
+openai>=1.12.0
+backoff>=2.2.1
+requests>=2.31.0
+pyalex>=0.13
+google-generativeai>=0.4.0
+torch>=2.0.0
+jupyter>=1.0.0
+notebook>=6.5.0
